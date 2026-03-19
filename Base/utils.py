@@ -11,19 +11,24 @@ from fractions import Fraction
 
 model_data = {
     "llama8b": {
-        "model_name": "deepseek-ai/DeepSeek-R1-Distill-Llama-8B",
-        "tokenizer_name": "deepseek-ai/DeepSeek-R1-Distill-Llama-8B",
+        "model_name": "/home/ubuntu/jxcao/huggingface/hub/DeepSeek-R1-Distill-Llama-8B",
+        "tokenizer_name": "/home/ubuntu/jxcao/huggingface/hub/DeepSeek-R1-Distill-Llama-8B",
         "special_token_id": 128014,
     },
     "qwen1.5b": {
-        "model_name": "deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B",
-        "tokenizer_name": "deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B",
+        "model_name": "/home/ubuntu/jxcao/huggingface/hub/DeepSeek-R1-Distill-Qwen-1.5B",
+        "tokenizer_name": "/home/ubuntu/jxcao/huggingface/hub/DeepSeek-R1-Distill-Qwen-1.5B",
         "special_token_id": 151649,
     },
     "qwen7b": {
-        "model_name": "deepseek-ai/DeepSeek-R1-Distill-Qwen-7B",
-        "tokenizer_name": "deepseek-ai/DeepSeek-R1-Distill-Qwen-7B",
+        "model_name": "/home/ubuntu/jxcao/huggingface/hub/DeepSeek-R1-Distill-Qwen-7B",
+        "tokenizer_name": "/home/ubuntu/jxcao/huggingface/hub/DeepSeek-R1-Distill-Qwen-7B",
         "special_token_id": 151649,
+    },
+    "qwen35_9b": {
+        "model_name": "/home/ubuntu/jxcao/huggingface/hub/Qwen3.5-9B",
+        "tokenizer_name": "/home/ubuntu/jxcao/huggingface/hub/Qwen3.5-9B",
+        "special_token_id": 248069,
     },
 }
 
